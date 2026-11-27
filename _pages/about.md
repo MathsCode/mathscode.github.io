@@ -25,7 +25,7 @@ My research focuses on efficient machine learning systems (MLSys), primarily the
 
 
 # 🔥 News
-- *2026.11*: &nbsp;🎤🎤 We release [LEGOSpec](https://arxiv.org/pdf/2611.33004), a composable framework for speculative draft design and training. Based on this framework, we find the workload-aware draft model architecture, DFlux. The [model weights](https://huggingface.co/collections/SJTU-DAI-Sys/legospec) and [framwork](https://github.com/SJTU-DAI-Sys/LEGOSpec) have been opensourced. 
+- *2026.11*: &nbsp;🎉🎉 We release [LEGOSpec](https://arxiv.org/pdf/2611.33004), a composable framework for speculative draft design and training. Based on this framework, we find the workload-aware draft model architecture, DFlux. The [model weights](https://huggingface.co/collections/SJTU-DAI-Sys/legospec) and [framwork](https://github.com/SJTU-DAI-Sys/LEGOSpec) have been opensourced. 
 - *2026.10*: &nbsp;🎤🎤 A invited talk (投机策略助力大模型高效推理) was given in Shenzhen, China. Thanks for the invitation of CCF-HPC 2026. This is my third talk in CCF-HPC.
 - *2026.10*: &nbsp;🎉🎉 We release [DLite](https://arxiv.org/pdf/2610.23787), a new draft model architecture in speculative decoding tailored for Agentic AI. We opensource the [models weight](https://huggingface.co/collections/SJTU-DAI-Sys/dlite), [inference code](https://github.com/SJTU-DAI-Sys/DLite) and training framework [LiteSpec](https://github.com/SJTU-DAI-Sys/LiteSpec).
 - *2026.09*: &nbsp;🎉🎉 MTPMoE was accepted by ASP-DAC 2027! Congrats to 永康. Look forward to meetingy you next January in Tokyo, Japan.
