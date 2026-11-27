@@ -159,7 +159,7 @@ ASP-DAC 2026 (CCF-C)
 {:.publication-category}
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ASPLOS 2026</div><img src='images/legospec_logo.svg.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/legospec_logo.svg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training](https://arxiv.org/pdf/2611.33004)
