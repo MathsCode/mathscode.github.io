@@ -66,9 +66,9 @@ My research focuses on efficient machine learning systems (MLSys), primarily the
 - Siming Chen (陈思铭, 2024.10~2025.6): Ph.D in Shanghai Jiao Tong University -->
 
 **Collaboration**
-- [Ke Hong (洪可)](https://nicsefc.ee.tsinghua.edu.cn/people/KeHong): second year Ph.D student supervised by [Prof. Yu Wang (汪玉)](https://nicsefc.ee.tsinghua.edu.cn/people/YuWang) in Tsinghua University
-- [Zhixin Wang (王治鑫)](https://scholar.google.com/citations?user=uoyGVBAAAAAJ&hl=zh-CN): second year Ph.D student supervised by [Prof. Siyuan Feng (冯思远)](https://syfeng.net/) in Zhejiang University and Shanghai Innovation Institude
-- [Yushun Xiang (项裕顺)](https://yushunxiang.github.io/): second year master student supervised by [Prof. Yonglu Li (李永露)](https://scholar.google.com.hk/citations?user=UExAaVgAAAAJ&hl=en) in Shanghai Jiao Tong University
+- [Ke Hong (洪可)](https://nicsefc.ee.tsinghua.edu.cn/people/KeHong): Ph.D student supervised by [Prof. Yu Wang (汪玉)](https://nicsefc.ee.tsinghua.edu.cn/people/YuWang) in Tsinghua University
+<!-- - [Zhixin Wang (王治鑫)](https://scholar.google.com/citations?user=uoyGVBAAAAAJ&hl=zh-CN): second year Ph.D student supervised by [Prof. Siyuan Feng (冯思远)](https://syfeng.net/) in Zhejiang University and Shanghai Innovation Institude -->
+<!-- - [Yushun Xiang (项裕顺)](https://yushunxiang.github.io/): second year master student supervised by [Prof. Yonglu Li (李永露)](https://scholar.google.com.hk/citations?user=UExAaVgAAAAJ&hl=en) in Shanghai Jiao Tong University -->
 
 
 # 📝 Publications 
@@ -410,9 +410,10 @@ Research Direction:
 - *2024.03*, **\[Invited Talk\]** NVIDIA GPU and LLM Exploration, Flat GEMM Optimization, SJTU @Shanghai, China
 
 # 💻 Service
-- *2026.01 - Now*, Reviewer, ICML 2026 <span style="color: red;">(Glod Reviewer, CCF-A, Top Conference)</span>
-- *2026.01 - Now*, Reviewer, IEEE Transactions on Parallel and Distributed Systems <span style="color: red;">(CCF-A, Top Journal)</span>
-- *2026.01 - Now*, Reviewer, IEEE Transactions on Image Processing <span style="color: red;">(CCF-A, Top Journal)</span>
+- *2026.12 - Now*, Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and System (IEEE TCAD, <span style="color: red;">CCF-A, Top Journal</span>)
+- *2026.01 - Now*, Reviewer, ICML 2026 <span style="color: red;">(Glod Reviewer)</span>, ICLR 2027 <span style="color: red;"> (CCF-A, Top Conference)</span>
+- *2026.01 - Now*, Reviewer, IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS, <span style="color: red;">CCF-A, Top Journal</span>)
+- *2026.01 - Now*, Reviewer, IEEE Transactions on Image Processing (IEEE TIP, <span style="color: red;">CCF-A, Top Journal</span>)
 - *2025.09 - Now*, Teaching Assistant, Thinking and Methodology in Programming (C++) (UG-CS1501-08) by [Prof. Weiguo Gu](https://me.sjtu.edu.cn/teacher_directory1/guweiguo.html)
 - *2025.02 - 2025.06*, Teaching Assistant, Algorithms and Complexity (UG-CS2308-01) by [Prof. Qingshen Ren](https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=85)
 - *2025.02 - 2025.06*, Teaching Assistant, Algorithm Design and Analysis (PG-CS7310H-033-M01) by [Prof. Guohao Dai](https://dai.sjtu.edu.cn/pepledetail.html?id=218)
